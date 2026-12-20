@@ -36,6 +36,8 @@ Administro, automatizo y aseguro sistemas — Linux · Windows · Proxmox · Red
 
 ### Homelab
 
+📂 Full documentation, scripts and roadmap: **[mgarciia18/homelab](https://github.com/mgarciia18/homelab)** · *contributions welcome*
+
 | Proyecto · Project | Qué es · What it is | Stack |
 |---|---|---|
 | **Virtualization node** | Low-power mini PC (Intel N95, 16 GB) running all my services | Proxmox VE |
