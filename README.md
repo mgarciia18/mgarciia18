@@ -1,6 +1,7 @@
 ## Hi, I'm Marc 👋
 
 **Junior Sysadmin · MSc student in Cybersecurity & Artificial Intelligence · Homelab builder · Automation with Bash & PowerShell**
+
 📍 Tarragona, Spain · Open to remote IT roles (sysadmin, infrastructure, security)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Marc%20García%20Bardales-0A66C2?logo=linkedin&logoColor=white)](https://es.linkedin.com/in/marc-garcia-bardales)
@@ -8,7 +9,7 @@
 ### About me
 - 💼 Junior Systems Administrator at **Recambios Aicrag**.
 - 🎓 Studying a double Master's degree in **Cybersecurity and Artificial Intelligence** at the Universitat Oberta de Catalunya (UOC).
-- 🖧 Background in Network Computer Systems Administration (CFGS ASIX) at Jesuïtes Bellvitge – Joan XXIII, Barcelona.
+- 🖥️ Background in Network Computer Systems Administration (CFGS ASIX) at Jesuïtes Bellvitge – Joan XXIII, Barcelona.
 - 🛡️ Focused on Linux & Windows administration, networking and cybersecurity: system hardening, incident response and secure deployment.
 - 🏠 I run my own homelab to practise everything I learn.
 
