@@ -27,12 +27,10 @@ Administro, automatizo y aseguro sistemas — Linux · Windows · Proxmox · Red
 
 ### Now
 
-| | |
-|---|---|
-| 💼 Work | Junior Systems Administrator at **Recambios Aicrag** |
-| 🎓 Study | Double MSc in **Cybersecurity & Artificial Intelligence** · UOC |
-| 🖥️ Background | CFGS ASIX · Jesuïtes Bellvitge – Joan XXIII |
-| 🛡️ Focus | Hardening, incident response, secure deployment |
+- 💼 **Work** — Junior Systems Administrator at **Recambios Aicrag**
+- 🎓 **Study** — Double MSc in **Cybersecurity & Artificial Intelligence** · UOC
+- 🖥️ **Background** — CFGS ASIX · Jesuïtes Bellvitge – Joan XXIII
+- 🛡️ **Focus** — Hardening, incident response, secure deployment
 
 ---
 
