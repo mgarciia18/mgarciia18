@@ -1,50 +1,56 @@
-## Hi, I'm Marc 👋
+<img src="./assets/header.svg" alt="Marc García Bardales · Junior Sysadmin · Tarragona, ES" width="100%">
 
-**Junior Sysadmin · MSc student in Cybersecurity & Artificial Intelligence · Homelab builder · Automation with Bash & PowerShell**
+<div align="center">
 
-📍 Tarragona, Spain · Open to remote IT roles (sysadmin, infrastructure, security)
+### Junior Sysadmin · Tarragona, ES 🇪🇸
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marc%20García%20Bardales-0A66C2?logo=linkedin&logoColor=white)](https://es.linkedin.com/in/marc-garcia-bardales)
+Administro, automatizo y aseguro sistemas — Linux · Windows · Proxmox · Redes.<br>
+*I keep systems running, automated and secure.*
 
-### About me
-- 💼 Junior Systems Administrator at **Recambios Aicrag**.
-- 🎓 Studying a double Master's degree in **Cybersecurity and Artificial Intelligence** at the Universitat Oberta de Catalunya (UOC).
-- 🖥️ Background in Network Computer Systems Administration (CFGS ASIX) at Jesuïtes Bellvitge – Joan XXIII, Barcelona.
-- 🛡️ Focused on Linux & Windows administration, networking and cybersecurity: system hardening, incident response and secure deployment.
-- 🏠 I run my own homelab to practise everything I learn.
+[LinkedIn](https://es.linkedin.com/in/marc-garcia-bardales) · Open to remote roles
 
-### 🏠 Homelab
-| Area | What I run |
-|---|---|
-| Virtualization | Proxmox VE on a low-power mini PC (Intel N95, 16 GB RAM) |
-| Remote access | Tailscale mesh VPN, no ports exposed to the Internet |
-| Networking | Managed switch + Wi-Fi 6 router, network segmented with VLANs |
-| Self-hosted cloud | Nextcloud and Immich for files and photos |
-| Monitoring | Website uptime checks with Telegram alerts |
-| Smart home & AI | Smart device control and a personal voice assistant (work in progress) |
-
-### ⚙️ Automation
-- Bash and PowerShell scripts for day-to-day administration tasks.
-- Apple device management basics with **Jamf**.
-- CI/CD with GitHub Actions: builds, tests, SAST and automated deployments with rollback.
-
-### 🧰 Tech stack
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?logo=proxmox&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-242424?logo=tailscale&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?logo=cisco&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
-![Apple / Jamf](https://img.shields.io/badge/Apple%20%2F%20Jamf-000000?logo=apple&logoColor=white)
+</div>
 
 ---
 
-<details>
-<summary>🇪🇸 En español</summary>
+### Stack
 
-Trabajo como **administrador de sistemas junior en Recambios Aicrag** mientras curso un **doble máster en Ciberseguridad e Inteligencia Artificial en la UOC**. Vengo del CFGS ASIX (Administración de Sistemas Informáticos en Red) en Jesuïtes Bellvitge – Joan XXIII. Me centro en la administración de sistemas Linux y Windows, las redes y la ciberseguridad (bastionado, respuesta a incidentes y puesta en producción segura). Practico en mi propio homelab con Proxmox, Tailscale, VLANs, Nextcloud e Immich, y automatizo tareas con Bash y PowerShell. **Abierto a oportunidades en remoto.**
+<div align="center">
 
-</details>
+<img src="https://skillicons.dev/icons?i=linux,windows,bash,powershell,git,githubactions,apple,vscode&theme=dark" alt="Linux, Windows, Bash, PowerShell, Git, GitHub Actions, Apple, VS Code">
+
+<sub>También · Also: Proxmox · Tailscale · Cisco · Jamf · Nextcloud · Immich · VLANs</sub>
+
+</div>
+
+---
+
+### Now
+
+| | |
+|---|---|
+| 💼 Work | Junior Systems Administrator at **Recambios Aicrag** |
+| 🎓 Study | Double MSc in **Cybersecurity & Artificial Intelligence** · UOC |
+| 🖥️ Background | CFGS ASIX · Jesuïtes Bellvitge – Joan XXIII |
+| 🛡️ Focus | Hardening, incident response, secure deployment |
+
+---
+
+### Homelab
+
+| Proyecto · Project | Qué es · What it is | Stack |
+|---|---|---|
+| **Virtualization node** | Low-power mini PC (Intel N95, 16 GB) running all my services | Proxmox VE |
+| **Remote access** | Mesh VPN to manage everything from anywhere, no open ports | Tailscale |
+| **Segmented network** | Managed switch + Wi-Fi 6 router with VLANs | Tenda · Huawei |
+| **Private cloud** | Self-hosted files and photos, an iCloud alternative | Nextcloud · Immich |
+| **Uptime monitor** | Website checks with instant alerts to my phone | Telegram bot |
+| **Jarvis** *(WIP)* | Personal voice assistant and smart home control | AI · Alexa |
+
+---
+
+### Automation
+
+- Bash & PowerShell scripts for day-to-day administration.
+- Apple device management with **Jamf**.
+- CI/CD with GitHub Actions: build, tests, SAST and automated deployments with rollback.
