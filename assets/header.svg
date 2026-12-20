@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Marc García Bardales · Junior Sysadmin · Tarragona, ES">
+  <defs>
+    <linearGradient id="line" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#f5f3ff"/>
+      <stop offset="1" stop-color="#ddd6fe"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1f2937" stroke-width="1" opacity="0.45"/>
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .tag  { font-size: 17px; font-weight: 700; letter-spacing: 5px; fill: #2dd4bf; }
+      .name { font-size: 64px; font-weight: 800; fill: url(#name); }
+      .stack{ font-size: 19px; fill: #9ca3af; letter-spacing: 1px; }
+      .prompt{ font-size: 15px; fill: #4b5563; }
+      .cursor{ fill: #2dd4bf; animation: blink 1.1s steps(1) infinite; }
+      .star { transform-origin: 1050px 150px; animation: pulse 3.2s ease-in-out infinite; }
+      .twinkle { animation: tw 2.4s ease-in-out infinite; }
+      .twinkle.b { animation-delay: 1.2s; }
+      @keyframes blink { 50% { opacity: 0; } }
+      @keyframes pulse { 0%,100% { transform: scale(1) rotate(0deg); opacity: 1; } 50% { transform: scale(1.08) rotate(8deg); opacity: .85; } }
+      @keyframes tw { 0%,100% { opacity: .2; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="#0b0f17"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="18" fill="none" stroke="#1f2937"/>
+
+  <text x="70" y="88" class="mono tag">JUNIOR SYSADMIN · TARRAGONA, ES</text>
+  <text x="66" y="170" class="sans name">Marc García Bardales</text>
+  <rect x="70" y="192" width="420" height="3" rx="1.5" fill="url(#line)"/>
+  <text x="70" y="240" class="mono stack">Linux · Windows · Proxmox · Bash · PowerShell · Networking</text>
+  <text x="70" y="280" class="mono prompt">marc@homelab:~$ <tspan fill="#9ca3af">whoami</tspan> <tspan fill="#6b7280">→ sysadmin · MSc Cybersecurity &amp; AI (UOC)</tspan><tspan class="cursor"> ▍</tspan></text>
+
+  <circle cx="1050" cy="150" r="120" fill="url(#glow)"/>
+  <g class="star">
+    <path d="M1050 50 C1058 118 1082 142 1150 150 C1082 158 1058 182 1050 250 C1042 182 1018 158 950 150 C1018 142 1042 118 1050 50 Z" fill="#22d3ee"/>
+    <path d="M1050 92 C1054 132 1068 146 1108 150 C1068 154 1054 168 1050 208 C1046 168 1032 154 992 150 C1032 146 1046 132 1050 92 Z" fill="#a5f3fc" opacity="0.55"/>
+  </g>
+  <circle cx="930" cy="70" r="3" fill="#a5f3fc" class="twinkle"/>
+  <circle cx="1145" cy="255" r="2.5" fill="#a5f3fc" class="twinkle b"/>
+  <circle cx="900" cy="250" r="2" fill="#5eead4" class="twinkle b"/>
+</svg>
